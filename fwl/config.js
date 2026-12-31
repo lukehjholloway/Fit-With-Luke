@@ -20,7 +20,7 @@ export const CONFIG = {
 
   /* ---------- Offers ---------- */
   dancePrice: '',         // LUKE CONFIRMS, like '$107 a month'. Blank points to the dance page, where his price is.
-  danceStart: '',         // like 'February 2'. Blank opens a waitlist. With a date, the button goes to the dance page to pay.
+  danceStart: 'February 1',   // Blank opens a waitlist. With a date, the button goes to the dance page to pay.
   takesMinors: true,      // false hides the "my child" choice
 
   /* ---------- Dancer clips. The same two videos as the dance page, so nothing is copied. Empty hides the section. ---------- */
