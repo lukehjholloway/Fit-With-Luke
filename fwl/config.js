@@ -31,6 +31,9 @@ export const CONFIG = {
 
   /* ---------- Reviews. Only real ones, with the person's permission. Three is right. Empty hides the section. ---------- */
   reviews: [
+    { quote: "Feeling more confident to do ori!! Doing a piece with some tifene and floor work and honestly don't think I'd be doing it without your guidance and support.", name: 'Maia', who: '' },
+    { quote: 'At 38 I just thought I was doomed to have creaky knees and was starting to think I was just slowing down after dancing for 21 years. The last 3 months proved me wrong and I feel stronger than ever.', name: 'Kim', who: '' },
+    { quote: "Every time I look at the clips I feel so overwhelmed with joy because I was able to do that on that stage, uff ... a dream come true. I will say it was a bit tough, sometimes I did doubt myself but I'm glad I kept going with doubts and fears.", name: 'Steph', who: '' },
     // { quote: 'What they said, in their words', name: 'First name, last initial', who: 'What they train for', photo: 'file.jpg' },
   ],
 
