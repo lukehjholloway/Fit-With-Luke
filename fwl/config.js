@@ -3,8 +3,8 @@ export const CONFIG = {
   /* ---------- Connect the back end (step 3 in START-HERE) ----------
      Both values are made to be public. The database rules are what keep records private.
      NEVER paste a key that says "service_role" or "secret" here. */
-  supabaseUrl: '',        // like https://abcdefgh.supabase.co
-  supabaseKey: '',        // the "publishable" (or older "anon") key
+  supabaseUrl: 'https://sswuubnksruunwvncdba.supabase.co',        // like https://abcdefgh.supabase.co
+  supabaseKey: 'sb_publishable_lQ8L7oTrRh-47Nfk2_0FwA_lLj0pdub',        // the "publishable" (or older "anon") key
 
   /* ---------- Links ---------- */
   site: 'https://fitwithluke.com',
