@@ -1,0 +1,14 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+/app/*
+  X-Frame-Options: DENY
+  Cache-Control: no-cache
+/coach/*
+  X-Frame-Options: DENY
+  Cache-Control: no-cache
+/fwl/*.js
+  Cache-Control: no-cache
+/fwl/*.css
+  Cache-Control: no-cache
