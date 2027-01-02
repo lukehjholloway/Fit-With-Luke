@@ -19,7 +19,7 @@ export const CONFIG = {
   freeWorkout: 'https://linktr.ee/fitwithluke_',   // people get this after they leave an email. A direct link to the workouts is better.
 
   /* ---------- Offers ---------- */
-  dancePrice: '',         // LUKE CONFIRMS, like '$107 a month'. Blank points to the dance page, where his price is.
+  dancePrice: '$107 a month',       // LUKE CONFIRMS, like '$107 a month'. Blank points to the dance page, where his price is.
   danceStart: 'February 1',   // Blank opens a waitlist. With a date, the button goes to the dance page to pay.
   takesMinors: true,      // false hides the "my child" choice
 
