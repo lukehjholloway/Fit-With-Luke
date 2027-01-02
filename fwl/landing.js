@@ -180,7 +180,7 @@ function scene(k) {   // a painted block with Luke's photo cut into it, wiped ac
   const s = scenes[k] = make('div', { className: 'scene ' + k }), f = VERSIONS[k].photo; s.setAttribute('aria-hidden', 'true');
   if (f) { const i = make('img', { src: pic(f), alt: '' }); i.addEventListener('load', () => i.classList.add('in')); s.append(i); } $('.lead').before(s); return s;
 }
-function choose(k, quick) {
+function choose(k, quick, first) {
   const v = VERSIONS[k] || START, s = k && scene(k), old = side; side = k;
   for (const o of Object.values(scenes)) o.classList.toggle('under', o !== s && o.classList.contains('open'));
   if (s) { if (quick) s.classList.add('quick'); $('.lead').before(s); void s.offsetWidth; s.classList.add('open'); }
@@ -188,12 +188,13 @@ function choose(k, quick) {
   document.body.dataset.side = k; sides.forEach(b => b.setAttribute('aria-pressed', b.dataset.side === k));
   $('#h1').textContent = v.h; $('#sub').textContent = v.sub; line.textContent = v.cta; line.href = v.href; top.classList.remove('opening');
   if (!quick && old !== k) { const l = $('.lead'); l.classList.remove('turn'); void l.offsetWidth; l.classList.add('turn'); }
-  if (k) { setPath(k); $('.offers').prepend($('#' + k)); pickTry(k === 'dancers' ? 'hold' : 'lift'); } else offers.forEach(o => $('.offers').append(o));
+  if (k) { if (!first) setPath(k); $('.offers').prepend($('#' + k)); pickTry(k === 'dancers' ? 'hold' : 'lift'); } else offers.forEach(o => $('.offers').append(o));
 }
 sides.forEach(b => { b.addEventListener('click', () => choose(side === b.dataset.side ? '' : b.dataset.side)); b.addEventListener('pointerenter', () => scene(b.dataset.side)); b.addEventListener('focus', () => scene(b.dataset.side)); });
 const want = q.get('for');
 if (PATHS.includes(want)) choose(want, true);
-else if (!still && !(window.scrollY > 20)) { try { if (!sessionStorage.fwl_opened) { sessionStorage.fwl_opened = 1; top.classList.add('opening'); } } catch { /* private window */ } }   // the three words land one by one, once a visit
+else choose('dancers', true, true);   // dancers come first; the form still asks who's training
+if (!PATHS.includes(want) && !still && !(window.scrollY > 20)) { try { if (!sessionStorage.fwl_opened) { sessionStorage.fwl_opened = 1; top.classList.add('opening'); } } catch { /* private window */ } }   // the three words land one by one, once a visit
 drawGoals(); show(1, false);
 
 /* ---------- the button at the bottom of a phone hides while the form is on screen ---------- */

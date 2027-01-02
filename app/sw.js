@@ -1,5 +1,5 @@
 // Keeps a copy of the app's own files, so it opens with no signal. Training data is never stored here.
-const NAME = 'fwl-12';
+const NAME = 'fwl-13';
 const FILES = ['./', 'start.js', 'manifest.webmanifest', ...['app', 'config', 'demo', 'engine', 'library', 'moment', 'store', 'ui'].map(f => `../fwl/${f}.js`), '../fwl/ui.css', '../fwl/fonts.css', '../fwl/vendor/supabase.js',
   ...['bebas-neue-latin-400', 'barlow-latin-400', 'barlow-latin-500', 'barlow-latin-600', 'barlow-latin-700'].map(f => `../fwl/fonts/${f}-normal.woff2`)];
 self.addEventListener('install', e => e.waitUntil(caches.open(NAME).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
